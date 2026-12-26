@@ -1,0 +1,29 @@
+# Cheyenne Hydraulic Repair
+> Independent quote and referral service for hydraulic repair in Cheyenne, Wyoming (Laramie County & I-80 / I-25 Corridor). Not a contractor.
+
+## Disclosure
+Cheyenne Hydraulic Repair forwards homeowner and property-owner quote requests to independent local providers who perform the work and set their own prices. Phone: Phone line coming soon. Email: 9mzk53z1@mail.grokbot.com.
+
+## Services
+- [Hydraulic hose replacement](https://flaminis.github.io/cheyennehydraulicrepair/services/hydraulic-hose-replacement/): Custom-crimped hose assemblies, steel-braid lines, and fitting replacements.
+- [Mobile / roadside service](https://flaminis.github.io/cheyennehydraulicrepair/services/mobile-on-site-hydraulic-repair/): Field dispatch requests for equipment stranded on job sites or I-80/I-25.
+- [Cylinder rebuild & resealing](https://flaminis.github.io/cheyennehydraulicrepair/services/hydraulic-cylinder-rebuild/): Seal kit replacement, rod straightening, honing, and pressure bench testing.
+- [Pumps, motors & valves](https://flaminis.github.io/cheyennehydraulicrepair/services/pumps-motors-and-valves/): Diagnostics, seal service, and replacement sourcing for gear/piston pumps and valves.
+- [Ag & ranch hydraulics](https://flaminis.github.io/cheyennehydraulicrepair/services/agricultural-and-ranch-equipment/): Hay equipment, tractor remotes, loader cylinders, and auger motor repairs.
+- [Fleet & snowplow systems](https://flaminis.github.io/cheyennehydraulicrepair/services/fleet-and-snowplow-hydraulics/): Liftgates, dump beds, salt spreaders, and winter plow cylinder/hose service.
+
+## Service Areas
+- [Cheyenne](https://flaminis.github.io/cheyennehydraulicrepair/areas/cheyenne/): Industrial corridor, I-80 & I-25
+- [Pine Bluffs](https://flaminis.github.io/cheyennehydraulicrepair/areas/pine-bluffs/): East along I-80 near NE line
+- [Burns](https://flaminis.github.io/cheyennehydraulicrepair/areas/burns/): East Laramie County
+- [Carpenter](https://flaminis.github.io/cheyennehydraulicrepair/areas/carpenter/): SE Laramie County
+- [Hillsdale](https://flaminis.github.io/cheyennehydraulicrepair/areas/hillsdale/): I-80 east corridor
+- [Laramie](https://flaminis.github.io/cheyennehydraulicrepair/areas/laramie/): West across I-80 summit
+- [Chugwater](https://flaminis.github.io/cheyennehydraulicrepair/areas/chugwater/): North along I-25
+- [F.E. Warren & West](https://flaminis.github.io/cheyennehydraulicrepair/areas/fe-warren-area/): West edge of Cheyenne
+
+## Key Pages
+- [Cost Guide](https://flaminis.github.io/cheyennehydraulicrepair/costs/)
+- [FAQ](https://flaminis.github.io/cheyennehydraulicrepair/faq/)
+- [Request Quotes](https://flaminis.github.io/cheyennehydraulicrepair/quote/)
+- [About & Photo Credits](https://flaminis.github.io/cheyennehydraulicrepair/about/)
